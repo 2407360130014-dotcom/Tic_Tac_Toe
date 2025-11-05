@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #548687;
+    text-align: center; /*X- axies me center per aa jata hai.*/
+}
+
+.container{
+    height: 70vh;
+     display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+}
+ .game{
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;/* box inline ho gaye*/
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+ }
+ .box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    -webkit-border-radius: 1rem;
+    -moz-border-radius: 1rem;
+    -ms-border-radius: 1rem;
+    -o-border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0 , 0 , 1.0);
+    font-size: 8vmin;
+    color: #b0413e;
+    background-color: #ffffc7;
+}
+
+ #reset_btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #191913;
+    color: white;
+    border-radius: 1 rem;
+    -webkit-border-radius: 1 rem;
+    -moz-border-radius: 1 rem;
+    -ms-border-radius: 1 rem;
+    -o-border-radius: 1 rem;
+    border: none;
+} 
+
+#new_btn{
+        padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #191913;
+    color: white;
+    border-radius: 1 rem;
+    -webkit-border-radius: 1 rem;
+    -moz-border-radius: 1 rem;
+    -ms-border-radius: 1 rem;
+    -o-border-radius: 1 rem;
+    border: none;
+
+}
+
+#msg{
+    color:#ffffc7;
+    font-size: 5vmin;
+}
+.msg_container{
+    height: 100vmin;
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+.hide{
+    display: none;
+}
